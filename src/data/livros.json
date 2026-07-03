@@ -1,0 +1,30 @@
+[
+{
+"id": 1,
+"titulo": "Dom Casmurro",
+"autor": "Machado de Assis",
+"categoria": "Literatura Brasileira",
+"nivel": "Intermediario",
+"status": "Quero ler",
+"ano": 1899,
+"nota": 4.8,
+"paginas": 256,
+"descricao": "Romance classico para discutir narrador, memoria, ambiguidade e interpretacao critica.",
+"tags": [
+"classico",
+"romance",
+"vestibular"
+]
+},
+{
+"id": 2,
+"titulo": "Capitaes da Areia",
+"autor": "Jorge Amado",
+"categoria": "Literatura Brasileira",
+"nivel": "Intermediario",
+"status": "Lendo",
+"ano": 1937,
+"nota": 4.7,
+"paginas": 280,
+"descricao": "Obra social sobre juventude, desigualdade, pertencimento e formacao humana.",
+"tags": [
