@@ -87,9 +87,9 @@ return (
   Uma interface construída com componentes reutilizáveis, filtros dinâmicos,
 cards responsivos e dados estruturados em JSON.
 </p>
-
 </div>
 </section>
+
 <PainelEstatisticas
 total={livrosBase.length}
 exibidos={livrosFiltrados.length}
@@ -104,16 +104,16 @@ categorias={categorias}
 valor={categoriaAtiva}
 aoAlterar={setCategoriaAtiva}
 />
-
 <FiltroStatus valor={statusAtivo} aoAlterar={setStatusAtivo} />
 </section>
+
 <ListaLivros
 livros={livrosFiltrados}
 favoritos={favoritos}
 aoAlternarFavorito={alternarFavorito}
 />
-
 </main>
+
 <Footer />
 </>
 )
